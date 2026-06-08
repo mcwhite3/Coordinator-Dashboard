@@ -39,15 +39,14 @@ st.markdown(
 col1, col2 = st.columns(2)
 
 with col1:
-    st.subheader("📁 Doc Finder")
+    st.subheader("🏷️ Product Scanner")
     st.write(
         """
-        Search Stock Request folders for shot lists and delivery lists using
-        MSM project numbers, descriptions, file names, month folders, date folders,
-        and project folder names.
+        Scan items in or out of the studio, verify them against delivery lists, 
+        and synchronize with the master studio inventory.
         """
     )
-    st.info("Use this when you need to find shot lists or delivery lists for a project.")
+    st.info("Use this when checking products in/out of the studio.")
 
 with col2:
     st.subheader("🔎 SKU Finder")
@@ -58,6 +57,29 @@ with col2:
         """
     )
     st.info("Use this when you need to locate a product/SKU across lists.")
+
+col3, col4 = st.columns(2)
+
+with col3:
+    st.subheader("📁 Doc Finder")
+    st.write(
+        """
+        Search Stock Request folders for shot lists and delivery lists using
+        MSM project numbers, descriptions, file names, month folders, date folders,
+        and project folder names.
+        """
+    )
+    st.info("Use this when you need to find shot lists or delivery lists for a project.")
+
+with col4:
+    st.subheader("📊 File Comparison")
+    st.write(
+        """
+        Compare CSV and Excel documents to highlight modifications, matches,
+        missing items, or discrepancies across files.
+        """
+    )
+    st.info("Use this to audit changes or verify differences between lists.")
 
 
 st.divider()
