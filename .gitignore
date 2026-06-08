@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# PyInstaller / executable output
+build/
+dist/
+*.exe
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Excel temporary files
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local/private config
+.env
+config.local.json
+secrets.json
+
+# Optional: ignore test output folders/files
+output/
+exports/
+reports/
